@@ -12,7 +12,7 @@ from sklearn.metrics import roc_curve, auc
 import warnings
 warnings.filterwarnings('ignore')
 
-# Column names
+
 feature_names = ['ID', 'Age', 'Gender', 'Education', 'Country', 'Ethnicity',
                 'Nscore', 'Escore', 'Oscore', 'Ascore', 'Cscore', 
                 'Impulsive', 'SS']
